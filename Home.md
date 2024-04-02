@@ -7,7 +7,7 @@ This will be an essential tool in the ecosystem it will act as a public good, wi
 
 ## 1. Overview
 
-BANS is the Beam equivalent of the popular ENS ([https://ens.domains/ 7](https://ens.domains/)) service on the Ethereum network. Unlike ENS, however, Beam service protects the privacy of the users by keeping the identity of the domain owner as well as the assets sent to this domain confidential and only visible to the owner of the domain.
+BANS is the Beam equivalent of the popular ENS ([https://ens.domains/](https://ens.domains/)) service on the Ethereum network. Unlike ENS, however, Beam service protects the privacy of the users by keeping the identity of the domain owner as well as the assets sent to this domain confidential and only visible to the owner of the domain.
 
 ## 2. Basic definitions
 
